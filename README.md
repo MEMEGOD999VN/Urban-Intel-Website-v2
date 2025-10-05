@@ -1,0 +1,1 @@
+TerraIntel v4 demo (working map + POWER API). Open index.html in browser. Click map to fetch POWER data (Temperature & Solar Radiation).
